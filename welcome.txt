@@ -1,0 +1,3 @@
+Welcome to blackjack!
+Place your bet and shoot for 21!
+Type !rules for rules, or !start to begin the game.

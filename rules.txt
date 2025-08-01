@@ -1,0 +1,23 @@
+
+Casino Rules
+
+The goal is to get 21, or as close as possible without going bust (over 21)
+
+A card's value is it's number (Two = 2, Ten = 10, etc), apart from an Ace which can equal 1 or 11, picture cards (Jack, Queen, King) are all worth 10
+
+If a player is dealt a hand containing an Ace and a card valued at 10 (Ten, Jack, Queen, King), they have blackjack.
+This is a most likely results in a win, unless the dealer also has blackjack, in which case it is a tie. Or the dealer has a 5 card trick (see below)
+
+If a player has 5 cards with a total value of less than 21, they have a 5 card trick and win by default.
+If a player has blackjack but the dealer gets a 5 card trick, the dealer wins.
+If a dealer has a 5 card trick, they win by default assuming the player hasn't already got a 5 card trick.
+
+If both the dealer and the player have an equal score it is a tie.
+
+Payouts $$$:
+Blackjack Win = 3:2
+Blackjack Tie = Wager returned
+5 Card Trick = 1:1
+Value Win = 1:1
+Value Tie = Wager returned
+
